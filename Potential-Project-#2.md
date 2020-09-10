@@ -1,1 +1,1 @@
-In this potential project, I would be focusing on blockchains. It would compose of small research describing blockchains, and then a larger, more implementation based project where I would be writing/coding 
+In this potential project, I would be focusing on blockchains. It would compose of small research describing blockchains, and then a larger, more implementation based project where I would be writing/coding a series of blockchains that would store logs over a network to further protect said logs from being tampered with. 
