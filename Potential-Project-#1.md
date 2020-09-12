@@ -1,3 +1,4 @@
 In this topic, I would be diving into problems that arise with cryptology and encryption relating to quantum computing and the possibility of a crypto break. In the current day, our society relies so heavily on cryptology to protect our data, so the idea that almost every crypto standard would be effectively useless when quantum computing becomes more powerful is very scary to many. 
 
 This project would be more researched-based, where I would be researching and documenting the realistic timeframe for when a crypto break occurs, if at all, as well as what organizations and the community as a whole should be doing to prepare for this. I will also research the quantum computers that are already made, such as the ones built by IBM and Google. This could possibly lead to a test being run based on these computers to determine how long it would take to break one or multiple encryptions, like AES128 and AES256. 
+
