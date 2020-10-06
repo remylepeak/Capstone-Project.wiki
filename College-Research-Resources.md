@@ -14,3 +14,5 @@ This page will include a growing list of all and any references that I have used
 
 5	Fedorov, A., Kiktenko, E., & Lvovsky, A. (2018, November 19). Quantum computers put blockchain security at risk. Retrieved September 12, 2020, from https://www.nature.com/articles/d41586-018-07449-z
 	Interesting article on blockchain security risk 
+ 
+6       https://research.google/teams/applied-science/quantum/
