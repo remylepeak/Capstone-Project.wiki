@@ -1,0 +1,1 @@
+This project consists of research I am taking that will be used later on in my Capstone final project. Here, I am diving into research on two specific areas of quantum computing. One is the current state of quantum computing, and the other is the effect fully operational quantum computers will have on current encryption standards. 
